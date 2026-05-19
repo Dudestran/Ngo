@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Queens Of Change Foundation</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f7fb;
+      color:#333;
+      line-height:1.6;
+    }
+
+   
+
+     nav{
+      width:100%;
+      background:#5a189a;
+      color:white;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:15px 65px;
+      position:sticky;
+      top:0;
+    }
+
+    .logo{
+      font-size:22px;
+      font-weight:bold;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+    }
+
+    nav ul li{
+      margin-left:20px;
+    }
+
+    nav ul li a{
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#ffd60a;
+    }
+
+    
+
+    .hero{
+      background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+      url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+      height:300px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .hero h1{
+      font-size:50px;
+      margin-bottom:10px;
+    }
+
+    .hero p{
+      font-size:20px;
+    }
+
+   
+
+    .container{
+      width:90%;
+      max-width:1100px;
+      margin:auto;
+      padding:60px 0;
+    }
+
+    .contact-box{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:40px;
+      background:white;
+      padding:40px;
+      border-radius:15px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    
+
+    .contact-info h2{
+      color:#7b2cbf;
+      margin-bottom:20px;
+      font-size:32px;
+    }
+
+    .contact-info p{
+      margin-bottom:15px;
+      font-size:17px;
+    }
+
+    .info-box{
+      margin-top:20px;
+    }
+
+    .info-box div{
+      margin-bottom:15px;
+      padding:15px;
+      background:#f4f4f4;
+      border-radius:10px;
+    }
+
+    
+
+    .contact-form h2{
+      color:#7b2cbf;
+      margin-bottom:20px;
+      font-size:32px;
+    }
+
+    form input,
+    form textarea{
+      width:100%;
+      padding:14px;
+      margin-bottom:20px;
+      border:1px solid #ccc;
+      border-radius:10px;
+      font-size:16px;
+      outline:none;
+    }
+
+    form textarea{
+      resize:none;
+      height:150px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:14px 30px;
+      background:#7b2cbf;
+      color:white;
+      border:none;
+      border-radius:30px;
+      font-size:17px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#5a189a;
+      transform:scale(1.05);
+    }
+
+   
+
+    footer{
+      background:#240046;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:50px;
+    }
+
+    
+
+    @media(max-width:768px){
+
+      nav{
+        flex-direction:column;
+      }
+
+      nav ul{
+        margin-top:20px;
+      }
+
+      .hero h1{
+        font-size:35px;
+      }
+
+      .contact-box{
+        grid-template-columns:1fr;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  
+
+  <nav>
+    <div class="logo">Queens Of Change Foundation</div>
+
+    <ul>
+      <li><a href="Ngo.html">Home</a></li>
+      <li><a href="About.html">About</a></li>
+    </ul>
+  </nav>
+
+  
+
+  <section class="hero">
+    <div>
+      <h1>Contact Us</h1>
+      <p>We Would Love To Hear From You</p>
+    </div>
+  </section>
+
+  
+
+  <div class="container">
+
+    <div class="contact-box">
+
+     
+
+      <div class="contact-info">
+
+        <h2>Get In Touch</h2>
+
+        <p>
+          Have questions, ideas, or want to volunteer with us?
+          Reach out to Queens Of Change Foundation and become part
+          of our mission to empower students and youth.
+        </p>
+
+        <div class="info-box">
+
+          <div>
+            <strong>Email:</strong><br>
+            contact@queensofchange.org
+          </div>
+
+          <div>
+            <strong>Phone:</strong><br>
+            +91 98765 43210
+          </div>
+
+          <div>
+            <strong>Address:</strong><br>
+            New Delhi, India
+          </div>
+
+        </div>
+
+      </div>
+
+      
+
+      <div class="contact-form">
+
+        <h2>Send Message</h2>
+
+        <form>
+
+          <input type="text" placeholder="Your Name" required>
+
+          <input type="email" placeholder="Your Email" required>
+
+          <input type="text" placeholder="Subject" required>
+
+          <textarea placeholder="Write your message here..." required></textarea>
+
+          <button type="submit" class="btn">Send Message</button>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  
+
+  <footer>
+    <p>© 2026 Queens Of Change Foundation | All Rights Reserved</p>
+  </footer>
+<script src="script.js"></script>
+</body>
+</html>

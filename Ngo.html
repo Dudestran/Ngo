@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Queens Of Change Foundation</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f7fb;
+      color:#333;
+      line-height:1.6;
+    }
+
+    header{
+      background:linear-gradient(135deg,#7b2cbf,#c77dff);
+      color:white;
+      padding:80px 20px;
+    }
+
+    header h1{
+      font-size:48px;
+      margin-bottom:10px;
+    }
+
+    header p{
+      font-size:20px;
+    }
+
+     nav{
+      width:100%;
+      background:#5a189a;
+      color:white;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:15px 65px;
+      position:sticky;
+      top:0;
+    }
+     nav ul{
+      display:flex;
+      list-style:none;
+    }
+
+    nav ul li{
+      margin-left:20px;
+    }
+
+    nav ul li a{
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#ffd60a;
+    }
+
+    .logo{
+      font-size:22px;
+      font-weight:bold;
+    }
+    .container{
+      width:90%;
+      max-width:1100px;
+      margin:auto;
+      padding:40px 0;
+    }
+
+    .about{
+      display:flex;
+      flex-wrap:wrap;
+      align-items:center;
+      gap:30px;
+    }
+
+    .about img{
+      width:100%;
+      max-width:450px;
+      border-radius:15px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .about-text{
+      flex:1;
+    }
+
+    .about-text h2{
+      color:#7b2cbf;
+      margin-bottom:15px;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+      margin-top:40px;
+    }
+
+    .card{
+      background:white;
+      padding:25px;
+      border-radius:15px;
+      text-align:center;
+      box-shadow:0 4px 8px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+    }
+
+    .card h3{
+      color:#7b2cbf;
+      margin-bottom:10px;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:25px;
+      padding:14px 30px;
+      background:#7b2cbf;
+      color:white;
+      text-decoration:none;
+      border-radius:30px;
+      font-size:18px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#5a189a;
+      transform:scale(1.05);
+    }
+
+    footer{
+      background:#240046;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:50px;
+    }
+
+    @media(max-width:768px){
+
+         nav{
+        flex-direction:column;
+      }
+
+      nav ul{
+        margin-top:10px;
+      }
+      header h1{
+        font-size:35px;
+      }
+
+      .about{
+        flex-direction:column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="logo">Queens Of Change Foundation</div>
+
+    <ul>
+      <li><a href="Ngo.html">Home</a></li>
+      <li><a href="About.html">About</a></li>
+      <li><a href="Contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  
+  <header>
+    <h1>Queens Of Change Foundation</h1>
+    <p>Empowering Youth • Inspiring Growth • Creating Change</p>
+  </header>
+
+  
+  
+
+  
+  <div class="container">
+    <section class="about">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop" alt="NGO Image">
+
+      <div class="about-text">
+        <h2>About Us</h2>
+        <p>
+          Queens Of Change Foundation is dedicated to helping students and beginners
+          discover opportunities to learn, grow, and achieve their dreams.
+          We believe education, mentorship, and community support can create a
+          brighter future for everyone.
+        </p>
+
+        <a href="#" class="btn">Join Us</a>
+      </div>
+    </section>
+
+    
+    <div class="cards">
+      <div class="card">
+        <h3>Education</h3>
+        <p>Providing guidance, workshops, and learning resources for students.</p>
+      </div>
+
+      <div class="card">
+        <h3>Community</h3>
+        <p>Building a supportive network where young people can connect and grow.</p>
+      </div>
+
+      <div class="card">
+        <h3>Empowerment</h3>
+        <p>Encouraging confidence, creativity, and leadership among youth.</p>
+      </div>
+    </div>
+  </div>
+
+
+  <footer>
+    <p>© 2026 Queens Of Change Foundation | All Rights Reserved</p>
+  </footer>
+  <script src="script.js"></script>
+
+</body>
+</html>
